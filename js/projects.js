@@ -1,0 +1,9 @@
+'use strict';
+(() => {
+ const filters=document.querySelector('.filter-row');const cards=[...document.querySelectorAll('.project-card')];const status=document.querySelector('.filter-status');if(!filters)return;
+ filters.hidden=false;
+ function filter(category, reveal=true){filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===category)));let count=0;cards.forEach(card=>{card.hidden=category!=='All Projects'&&card.dataset.category!==category;if(!card.hidden){count++;if(reveal)card.classList.add('revealed');}});status.textContent=`Showing ${count} of ${cards.length} projects`;}
+ filters.addEventListener('click',event=>{const b=event.target.closest('button[data-filter]');if(b)filter(b.dataset.filter);});filter('All Projects',false);
+ cards.forEach(card=>{const detail=card.querySelector('details');detail.addEventListener('toggle',()=>{const chart=detail.querySelector('.project-chart');if(chart&&detail.open){chart.classList.remove('chart-animate');requestAnimationFrame(()=>chart.classList.add('chart-animate'));}});});
+ function openHash(){const id=location.hash.slice(1);const card=cards.find(c=>c.id===id);if(card){filter('All Projects');card.querySelector('details').open=true;card.scrollIntoView({block:'start'});}}addEventListener('hashchange',openHash);openHash();
+})();
