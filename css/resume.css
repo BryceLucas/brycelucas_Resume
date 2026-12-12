@@ -14,3 +14,54 @@
 @media(max-width:600px){.container{padding:20px 16px 40px}.nav{padding:10px 14px;gap:8px}.brand{width:38px;height:38px}.nav-list{gap:0}.nav-list a{padding:8px 9px;font-size:.82rem}.resume-header{grid-template-columns:1fr;gap:20px;padding:24px}.resume-header .avatar{max-width:132px}.title{text-align:center}.tagline,.subtitle{text-align:center}.stats{grid-template-columns:1fr!important}.stats .card{min-height:0}.section-title{gap:10px}.kv li{grid-template-columns:1fr;gap:3px}.item{padding:20px}.book-row{grid-template-columns:80px minmax(0,1fr)}.book-row img{width:80px}.actions .btn{flex:1}.contact{justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.btn:hover,.stats .card:hover{transform:none}}
 @media print{:root{color-scheme:light;--text:#111;--muted:#444;--gold-2:#624700;--link:#333;--border:#ccc}body,.card,.item,.note{background:white!important;color:#111;box-shadow:none}.site-header,.actions,body::before{display:none}.container{max-width:none;padding:0}.item,.card{break-inside:avoid}.section{margin-top:24px}.pill-row li{color:#222;background:white}.title{font-size:32pt}}
+
+
+/* Professional recognition — shared award cards */
+.recognition-card {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 42px);
+  border-color: #d5b66d55;
+  background: radial-gradient(ellipse at 0 0, #d5b66d12, transparent 60%), linear-gradient(145deg, #181d24, #101319);
+}
+.recognition-photo {
+  display: block;
+  border: 1px solid #d5b66d55;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.recognition-photo img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+}
+.recognition-date {
+  color: var(--gold);
+  font-size: .82rem;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+.recognition-content h3 {
+  color: var(--gold-2);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin-bottom: 12px;
+}
+.recognition-content p:last-child { margin-bottom: 0; }
+.recognition-card-compact {
+  grid-template-columns: minmax(0, 150px) minmax(0, 1fr);
+  margin-bottom: 22px;
+}
+.recognition-card-compact .recognition-content h3 { font-size: 1.3rem; }
+.recognition-card-compact .recognition-photo img { max-height: 180px; }
+@media (max-width: 600px) {
+  .recognition-card, .recognition-card-compact { grid-template-columns: 1fr; }
+  .recognition-photo { width: 100%; max-width: 260px; justify-self: center; }
+  .recognition-card-compact .recognition-photo { max-width: 150px; }
+}
+@media print {
+  .recognition-card { background: white !important; box-shadow: none; }
+  .recognition-date { color: #624700; }
+}
