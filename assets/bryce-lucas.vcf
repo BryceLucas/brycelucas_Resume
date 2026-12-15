@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lucas;Bryce;;;
+FN:Bryce Lucas
+ORG:United Mortgage Lending
+TITLE:IT Operations & Infrastructure Administrator
+EMAIL;TYPE=INTERNET,WORK:brycelucas2019@gmail.com
+item1.URL:https://brycelucas.github.io/brycelucas_Resume/index.html
+item1.X-ABLabel:Portfolio
+item2.URL:https://www.linkedin.com/in/bryce-lucas-551767218/
+item2.X-ABLabel:LinkedIn
+item3.URL:https://github.com/BryceLucas
+item3.X-ABLabel:GitHub
+END:VCARD

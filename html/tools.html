@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bryce Lucas — IT Operating Model Simulator</title>
+    <link rel="stylesheet" href="../css/resume.css" />
+    <!-- Personal Favicon -->
+<link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/tools.js"></script>
+      <!-- Social sharing and portfolio search -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bryce Lucas | Professional Portfolio">
+    <meta property="og:title" content="Bryce Lucas | IT Operating Model Simulator">
+    <meta property="og:description" content="Compare outsourced, co-managed and in-house IT operating costs.">
+    <meta property="og:url" content="https://brycelucas.github.io/brycelucas_Resume/html/tools.html">
+    <meta property="og:image" content="https://brycelucas.github.io/brycelucas_Resume/assets/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bryce Lucas — IT Operations &amp; Infrastructure Administrator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bryce Lucas | IT Operating Model Simulator">
+    <meta name="twitter:description" content="Compare outsourced, co-managed and in-house IT operating costs.">
+    <meta name="twitter:image" content="https://brycelucas.github.io/brycelucas_Resume/assets/img/social-preview.png">
+    <meta name="twitter:image:alt" content="Bryce Lucas — IT Operations &amp; Infrastructure Administrator">
+    <link rel="stylesheet" href="../css/command-palette.css">
+    <script defer src="../js/command-palette.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="../index.html">BL</a>
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="my_resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="technology.html">Technology</a></li>
+          <li><a href="tools.html" aria-current="page">Tools</a></li>
+          <li class="portfolio-search-item"><button type="button" class="portfolio-search-trigger" data-portfolio-search aria-label="Search portfolio" aria-keyshortcuts="Control+k Meta+k"> <span aria-hidden="true">⌕</span> Search <kbd>Ctrl K</kbd></button></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Enterprise IT Operating Model Simulator</h1>
+      <section class="card">
+        <h2 id="my-perspective-on-it-operating-models">My Perspective on IT Operating Models</h2>
+        <p>
+          I view IT as a strategic investment that should balance cost,
+          security, scalability and operational control. As organizations grow,
+          fully outsourced IT can become increasingly expensive, making
+          co-managed and in-house models more financially competitive.
+        </p>
+        <p>
+          My approach is to evaluate staffing, licensing, external services and
+          operational requirements through total cost of ownership to identify
+          the most sustainable IT operating model for an organization's size and
+          needs.
+        </p>
+      </section>
+      <section class="section card">
+        <h2 id="model-assumptions">Model assumptions</h2>
+        <p class="muted">
+          FTE means full-time equivalent: the workload of one full-time
+          employee. Salary and payroll burden determine the annual cost per FTE.
+        </p>
+        <form id="cost-model">
+          <div class="model-inputs">
+            <label for="users"
+              >Employees<input
+                id="users"
+                type="number"
+                min="1"
+                max="100000"
+                value="500"
+                required /></label
+            ><label for="msp"
+              >Outsourced MSP ($/user/month)<input
+                id="msp"
+                type="number"
+                min="0"
+                max="10000"
+                value="100"
+                required /></label
+            ><label for="co"
+              >Co-managed MSP ($/user/month)<input
+                id="co"
+                type="number"
+                min="0"
+                max="10000"
+                value="40"
+                required /></label
+            ><label for="hybrid"
+              >Co-managed internal staff (FTEs)<input
+                id="hybrid"
+                type="number"
+                min="0"
+                max="1000"
+                value="3"
+                required /></label
+            ><label for="internal"
+              >In-house staff (FTEs)<input
+                id="internal"
+                type="number"
+                min="0"
+                max="1000"
+                value="6"
+                required /></label
+            ><label for="salary"
+              >Average annual salary ($)<input
+                id="salary"
+                type="number"
+                min="0"
+                max="1000000"
+                value="80000"
+                required /></label
+            ><label for="burden"
+              >Payroll and benefits burden (%)<input
+                id="burden"
+                type="number"
+                min="0"
+                max="100"
+                value="25"
+                required /></label
+            ><label for="license"
+              >In-house licensing ($/user/month)<input
+                id="license"
+                type="number"
+                min="0"
+                max="10000"
+                value="25"
+                required /></label
+            ><label for="tools"
+              >Additional in-house tools ($/year)<input
+                id="tools"
+                type="number"
+                min="0"
+                max="10000000"
+                value="30000"
+                required
+            /></label>
+          </div>
+          <div class="actions">
+            <button class="btn ghost" type="reset">Reset assumptions</button
+            ><button class="btn primary" type="button" id="export-model">
+              Export CSV
+            </button>
+          </div>
+        </form>
+        <p id="model-error" role="status"></p>
+      </section>
+      <section class="section card">
+        <h2 id="operating-cost-comparison">Operating cost comparison</h2>
+        <div id="model-results" class="model-results" aria-live="polite"></div>
+        <p class="muted">
+          Illustrative assumptions, not employer financial data. MSP rates are
+          assumed to include applicable licensing. Excludes transition costs,
+          hardware and unmodeled services. Five-year totals assume constant
+          costs and headcount. Compare service scope and risk as well as cost.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">© <span id="year"></span> Bryce Lucas</footer>
+  </body>
+</html>

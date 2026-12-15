@@ -1,0 +1,16 @@
+/* Isolated portfolio search styles; existing stylesheets remain unchanged. */
+.portfolio-search-item { display: flex; align-items: center; }
+.portfolio-search-trigger { font: inherit; font-size: .85rem; font-weight: 650; color: var(--gold-2); background: #d5b66d13; border: 1px solid #d5b66d55; border-radius: 9px; padding: 7px 11px; cursor: pointer; white-space: nowrap; }
+.portfolio-search-trigger kbd { font: inherit; font-size: .7rem; opacity: .75; margin-left: 5px; }
+.portfolio-search-dialog { width: min(620px, calc(100% - 28px)); max-height: 85dvh; padding: 20px; border: 1px solid #d5b66d80; border-radius: 16px; background: #141922; color: var(--text); box-shadow: 0 20px 80px #000a; overflow: auto; }
+.portfolio-search-dialog::backdrop { background: #000b; backdrop-filter: blur(4px); }
+.portfolio-search-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.portfolio-search-header h2 { margin: 0; font-size: 1.25rem; }
+.portfolio-search-header button { color: var(--gold-2); background: transparent; border: 1px solid var(--border); border-radius: 8px; font-size: 1.4rem; cursor: pointer; padding: 0 12px; }
+.portfolio-search-dialog input { width: 100%; padding: 12px; font: inherit; color: var(--text); background: #090b0e; border: 1px solid var(--gold); border-radius: 8px; }
+.portfolio-search-status, .portfolio-search-footer { color: var(--muted); font-size: .8rem; margin: 10px 0; }
+#portfolio-search-results { max-height: 48dvh; overflow-y: auto; display: grid; gap: 4px; }
+#portfolio-search-results [role=option] { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; }
+#portfolio-search-results [role=option][aria-selected=true], #portfolio-search-results [role=option]:hover { background: #d5b66d18; border-color: #d5b66d66; }
+#portfolio-search-results small { color: var(--gold-2); flex-shrink: 0; font-size: .75rem; }
+@media (max-width: 700px) { .portfolio-search-trigger kbd { display: none; } .portfolio-search-dialog { padding: 14px; } }

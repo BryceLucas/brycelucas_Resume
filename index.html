@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -8,7 +8,9 @@
       name="description"
       content="Bryce Lucas — IT operations, infrastructure and enterprise systems professional with 5+ years of combined IT experience across financial services, manufacturing and higher education."
     />
-    <link rel="icon" type="image/jpeg" href="assets/img/OU campus.jpg" />
+    <!-- Personal Favicon -->
+<link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
     <!-- One shared stylesheet for the whole site so everything keeps the same OU look -->
     <link rel="stylesheet" href="css/resume.css" />
     <style>
@@ -41,6 +43,23 @@
         }
       }
     </style>
+      <!-- Social sharing and portfolio search -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bryce Lucas | Professional Portfolio">
+    <meta property="og:title" content="Bryce Lucas | Professional Portfolio">
+    <meta property="og:description" content="Professional portfolio, career accomplishments and contact information.">
+    <meta property="og:url" content="https://brycelucas.github.io/brycelucas_Resume/index.html">
+    <meta property="og:image" content="https://brycelucas.github.io/brycelucas_Resume/assets/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bryce Lucas — IT Operations &amp; Infrastructure Administrator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bryce Lucas | Professional Portfolio">
+    <meta name="twitter:description" content="Professional portfolio, career accomplishments and contact information.">
+    <meta name="twitter:image" content="https://brycelucas.github.io/brycelucas_Resume/assets/img/social-preview.png">
+    <meta name="twitter:image:alt" content="Bryce Lucas — IT Operations &amp; Infrastructure Administrator">
+    <link rel="stylesheet" href="css/command-palette.css">
+    <script defer src="js/command-palette.js"></script>
   </head>
   <body>
     <!-- Sticky top nav so visitors can hop between pages easily -->
@@ -50,8 +69,10 @@
         <ul class="nav-list">
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="html/my_resume.html">Resume</a></li>
-            <li><a href="html/projects.html">Projects</a></li>
-            <li><a href="html/technology.html">Technology</a></li>
+          <li><a href="html/projects.html">Projects</a></li>
+          <li><a href="html/technology.html">Technology</a></li>
+          <li><a href="html/tools.html">Tools</a></li>
+          <li class="portfolio-search-item"><button type="button" class="portfolio-search-trigger" data-portfolio-search aria-label="Search portfolio" aria-keyshortcuts="Control+k Meta+k"> <span aria-hidden="true">⌕</span> Search <kbd>Ctrl K</kbd></button></li>
         </ul>
       </nav>
     </header>
@@ -79,18 +100,19 @@
           </p>
 
           <p class="intro-text">
-            I’m Bryce Lucas, an IT operations and infrastructure professional with
-            5+ years of combined IT experience across financial services, automotive
-            manufacturing and higher education. At United Mortgage Lending, I lead
-            daily IT operations, technical staff development, infrastructure projects
-            and managed service provider coordination, supporting 450+ employees
-            and approximately 700 devices.
+            I’m Bryce Lucas, an IT operations and infrastructure professional
+            with 5+ years of combined IT experience across financial services,
+            automotive manufacturing and higher education. At United Mortgage
+            Lending, I lead daily IT operations, technical staff development,
+            infrastructure projects and managed service provider coordination,
+            supporting 450+ employees and approximately 700 devices.
           </p>
           <p class="intro-text">
-            I combine hands-on enterprise systems administration with project leadership,
-            strategic planning, financial modeling and continuous improvement. My focus
-            is delivering secure, scalable technology services that improve operational
-            reliability and create measurable business value.
+            I combine hands-on enterprise systems administration with project
+            leadership, strategic planning, financial modeling and continuous
+            improvement. My focus is delivering secure, scalable technology
+            services that improve operational reliability and create measurable
+            business value.
           </p>
 
           <div class="actions">
@@ -104,31 +126,58 @@
 
       <!-- Professional accomplishments -->
       <section class="section">
-        <h2 class="section-title">Professional Impact</h2>
+        <h2 class="section-title" id="professional-impact">Professional Impact</h2>
         <div class="stats">
           <article class="card">
-            <h3 style="margin: 0.2rem 0 0.6rem"><span class="accent">5+ years</span></h3>
+            <h3 style="margin: 0.2rem 0 0.6rem">
+              <span class="accent">5+ years</span>
+            </h3>
             <p class="muted">Combined IT experience across three industries.</p>
           </article>
           <article class="card">
-            <h3 style="margin: 0.2rem 0 0.6rem"><span class="accent">450+ employees</span></h3>
-            <p class="muted">IT experience across three organizations in three sectors: financial services, automotive manufacturing and higher education; currently supporting 450+ employees and approximately 700 devices.</p>
+            <h3 style="margin: 0.2rem 0 0.6rem">
+              <span class="accent">450+ employees</span>
+            </h3>
+            <p class="muted">
+              IT experience across three organizations in three sectors:
+              financial services, automotive manufacturing and higher education;
+              currently supporting 450+ employees and approximately 700 devices.
+            </p>
           </article>
           <article class="card">
-            <h3 style="margin: 0.2rem 0 0.6rem"><span class="accent">$175,000+</span></h3>
-            <p class="muted">Estimated combined projected savings and capital cost avoidance.</p>
+            <h3 style="margin: 0.2rem 0 0.6rem">
+              <span class="accent">$175,000+</span>
+            </h3>
+            <p class="muted">
+              Estimated combined projected savings and capital cost avoidance.
+            </p>
           </article>
           <article class="card">
-            <h3 style="margin: 0.2rem 0 0.6rem"><span class="accent">210 desks</span></h3>
-            <p class="muted">Office expansion and workstation infrastructure installations.</p>
+            <h3 style="margin: 0.2rem 0 0.6rem">
+              <span class="accent">210 desks</span>
+            </h3>
+            <p class="muted">
+              Office expansion and workstation infrastructure installations.
+            </p>
           </article>
           <article class="card">
-            <h3 style="margin: 0.2rem 0 0.6rem"><span class="accent">Up to $300K annually</span></h3>
-            <p class="muted">Potential annual savings identified through strategic IT operating models and staffing forecasts for 500–1,000 employees.</p>
+            <h3 style="margin: 0.2rem 0 0.6rem">
+              <span class="accent">Up to $300K annually</span>
+            </h3>
+            <p class="muted">
+              Potential annual savings identified through strategic IT operating
+              models and staffing forecasts for 500–1,000 employees.
+            </p>
           </article>
           <article class="card">
-            <h3 style="margin: 0.2rem 0 0.6rem"><span class="accent">24% &amp; 26% rate reductions</span></h3>
-            <p class="muted">Negotiated telecom/networking and printer contract rate reductions, respectively, representing $40,000+ in projected contractual savings.</p>
+            <h3 style="margin: 0.2rem 0 0.6rem">
+              <span class="accent">24% &amp; 26% rate reductions</span>
+            </h3>
+            <p class="muted">
+              Negotiated telecom/networking and printer contract rate
+              reductions, respectively, representing $40,000+ in projected
+              contractual savings.
+            </p>
           </article>
         </div>
       </section>
@@ -137,19 +186,91 @@
       <section class="section" id="recognition">
         <h2 class="section-title">Professional Recognition</h2>
         <article class="card recognition-card">
-          <a class="recognition-photo" href="assets/img/Hardest%20Worker%202026.jpg" target="_blank" rel="noopener" aria-label="View full award photograph">
-            <img src="assets/img/Hardest%20Worker%202026.jpg" alt="United Mortgage Lending Hardest Worker of 2026 award" loading="lazy" />
+          <a
+            class="recognition-photo"
+            href="assets/img/Hardest%20Worker%202026.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="View full award photograph"
+          >
+            <img
+              src="assets/img/Hardest%20Worker%202026.jpg"
+              alt="United Mortgage Lending Hardest Worker of 2026 award"
+              loading="lazy"
+            />
           </a>
           <div class="recognition-content">
-            <p class="recognition-date">December 2026 · United Mortgage Lending</p>
+            <p class="recognition-date">
+              December 2026 · United Mortgage Lending
+            </p>
             <h3>Hardest Worker of 2026</h3>
-            <p class="muted">Received company-wide recognition at United Mortgage Lending's annual company celebration on December 11, 2026.</p>
+            <p class="muted">
+              Received company-wide recognition at United Mortgage Lending's
+              annual company celebration on December 11, 2026.
+            </p>
           </div>
         </article>
       </section>
 
+      <section class="section" id="journey">
+        <h2 class="section-title">Professional Journey</h2>
+        <div class="journey">
+          <article class="item">
+            <p class="accent">
+              Sept 2021 – May 2023 · Automotive manufacturing
+            </p>
+            <h3>Plastic Omnium</h3>
+            <p>IT Operations Engineer (Contract)</p>
+            <div class="journey-metrics">
+              <div><strong>1,300+</strong><span>Tickets resolved</span></div>
+              <div><strong>400+</strong><span>Users supported</span></div>
+              <div>
+                <strong>350+</strong><span>Users under MDM management</span>
+              </div>
+            </div>
+            <p class="muted">
+              Enterprise support, endpoint management and SFTP vendor
+              integrations.
+            </p>
+          </article>
+          <article class="item">
+            <p class="accent">Aug 2023 – Dec 2025 · Higher education</p>
+            <h3>Oakland University</h3>
+            <p>Information Support Specialist (Internship)</p>
+            <div class="journey-metrics">
+              <div>
+                <strong>2+ years</strong><span>Institutional IT support</span>
+              </div>
+              <div>
+                <strong>Deployment</strong><span>1000+ Devices imaged</span>
+              </div>
+              <div><strong>Lifecycle</strong><span>Asset management</span></div>
+            </div>
+            <p class="muted">
+              Academic technology support, workstation deployment and inventory.
+            </p>
+          </article>
+          <article class="item">
+            <p class="accent">Feb 2026 – Present · Financial services</p>
+            <h3>United Mortgage Lending</h3>
+            <p>IT Operations &amp; Infrastructure Administrator</p>
+            <div class="journey-metrics">
+              <div><strong>450+</strong><span>Employees supported</span></div>
+              <div>
+                <strong>$175K+</strong
+                ><span>Projected savings and cost avoidance</span>
+              </div>
+              <div><strong>210</strong><span>Desk installations</span></div>
+            </div>
+            <p class="muted">
+              IT operations leadership, infrastructure delivery and strategic
+              planning.
+            </p>
+          </article>
+        </div>
+      </section>
       <section class="section">
-        <h2 class="section-title">Areas of Expertise</h2>
+        <h2 class="section-title" id="areas-of-expertise">Areas of Expertise</h2>
         <article class="card">
           <ul class="pill-row">
             <li>IT Operations &amp; Service Delivery</li>
@@ -167,9 +288,11 @@
       </section>
 
       <section class="section">
-        <h2 class="section-title">Education</h2>
+        <h2 class="section-title" id="education">Education</h2>
         <article class="card">
-          <h3 style="margin: 0.2rem 0 0.6rem">Bachelor of Science in Information Technology</h3>
+          <h3 style="margin: 0.2rem 0 0.6rem">
+            Bachelor of Science in Information Technology
+          </h3>
           <p class="muted">Oakland University — Graduated December 2025</p>
         </article>
       </section>
@@ -187,6 +310,45 @@
               border-radius: 0.8rem;
             "
           />
+        </article>
+      </section>
+      <section class="section" id="connect">
+        <h2 class="section-title">Connect With Me</h2>
+        <article class="card contact-card">
+          <img
+            class="contact-portrait"
+            src="assets/img/PFP.jpg"
+            alt="Bryce Lucas"
+          />
+          <div>
+            <h3>Bryce Lucas</h3>
+            <p class="accent">IT Operations &amp; Infrastructure</p>
+            <p class="muted">Michigan, United States</p>
+            <div class="actions">
+              <a
+                class="btn ghost"
+                href="https://www.linkedin.com/in/bryce-lucas-551767218/"
+                >LinkedIn</a
+              ><a class="btn ghost" href="https://github.com/BryceLucas"
+                >GitHub</a
+              ><a class="btn ghost" href="mailto:brycelucas2019@gmail.com"
+                >Email</a
+              ><a class="btn ghost" href="assets/Bryce%20Lucas%20Resume.pdf"
+                >Resume PDF</a
+              ><a class="btn primary" href="assets/bryce-lucas.vcf" download
+                >Save contact</a
+              >
+            </div>
+          </div>
+          <figure>
+            <img
+              src="assets/img/portfolio-qr.png"
+              alt="QR code linking to this portfolio"
+              width="150"
+              height="150"
+            />
+            <figcaption>Scan to visit portfolio</figcaption>
+          </figure>
         </article>
       </section>
     </main>

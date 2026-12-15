@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -8,9 +8,27 @@
       name="description"
       content="Resume of Bryce Lucas — IT operations leadership, enterprise infrastructure and systems administration with 5+ years of combined IT experience."
     />
-    <link rel="icon" type="image/png" href="../assets/img/OU campus.jpg" />
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
+    <link rel="icon" type="image/png" href="../assets/img/favicon.png">
     <!-- Shared OU theme so this page matches the rest of the site -->
     <link rel="stylesheet" href="../css/resume.css" />
+      <!-- Social sharing and portfolio search -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bryce Lucas | Professional Portfolio">
+    <meta property="og:title" content="Bryce Lucas | Professional Resume">
+    <meta property="og:description" content="Professional experience, technical skills, education and recognition.">
+    <meta property="og:url" content="https://brycelucas.github.io/brycelucas_Resume/html/my_resume.html">
+    <meta property="og:image" content="https://brycelucas.github.io/brycelucas_Resume/assets/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bryce Lucas — IT Operations &amp; Infrastructure Administrator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bryce Lucas | Professional Resume">
+    <meta name="twitter:description" content="Professional experience, technical skills, education and recognition.">
+    <meta name="twitter:image" content="https://brycelucas.github.io/brycelucas_Resume/assets/img/social-preview.png">
+    <meta name="twitter:image:alt" content="Bryce Lucas — IT Operations &amp; Infrastructure Administrator">
+    <link rel="stylesheet" href="../css/command-palette.css">
+    <script defer src="../js/command-palette.js"></script>
   </head>
   <body class="theme-ou">
     <!-- Simple, persistent nav so recruiters can jump around quickly -->
@@ -20,8 +38,10 @@
         <ul class="nav-list">
           <li><a href="../index.html">Home</a></li>
           <li><a href="my_resume.html" aria-current="page">Resume</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="technology.html">Technology</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="technology.html">Technology</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li class="portfolio-search-item"><button type="button" class="portfolio-search-trigger" data-portfolio-search aria-label="Search portfolio" aria-keyshortcuts="Control+k Meta+k"> <span aria-hidden="true">⌕</span> Search <kbd>Ctrl K</kbd></button></li>
         </ul>
       </nav>
     </header>
@@ -44,46 +64,58 @@
           </p>
           <ul class="contact">
             <li>
-              <a href="mailto:brycelucas2019@gmail.com">brycelucas2019@gmail.com</a>
+              <a href="mailto:brycelucas2019@gmail.com"
+                >brycelucas2019@gmail.com</a
+              >
             </li>
             <li><a href="tel:+15868943827">(586) 894-3827</a></li>
             <li>Macomb, MI</li>
             <li>
-              <a href="https://github.com/BryceLucas" target="_blank" rel="noopener"
-                >github.com/BryceLucas</a>
+              <a
+                href="https://github.com/BryceLucas"
+                target="_blank"
+                rel="noopener"
+                >github.com/BryceLucas</a
+              >
             </li>
             <li>
               <a
                 href="https://www.linkedin.com/in/bryce-lucas-551767218"
                 target="_blank"
                 rel="noopener"
-                >LinkedIn</a>
+                >LinkedIn</a
+              >
             </li>
           </ul>
           <!-- Handy CTAs (PDF + email) -->
           <div class="actions">
             <a class="btn primary" href="../assets/Bryce Lucas Resume.pdf"
-              >Download Resume (PDF)</a>
-            <a class="btn ghost" href="mailto:brycelucas2019@gmail.com">Email Me</a>
+              >Download Resume (PDF)</a
+            >
+            <a class="btn ghost" href="mailto:brycelucas2019@gmail.com"
+              >Email Me</a
+            >
           </div>
         </div>
       </section>
 
       <!-- Quick story of what I’m good at and where I shine -->
       <section class="section">
-        <h2 class="section-title">Professional Summary</h2>
+        <h2 class="section-title" id="professional-summary">Professional Summary</h2>
         <p>
-          IT operations and infrastructure professional with 5+ years of combined IT experience
-          across financial services, automotive manufacturing and higher education. Currently
-          leading daily IT operations at United Mortgage Lending, combining hands-on enterprise
-          systems administration with technical staff development, infrastructure project management,
-          MSP oversight, financial modeling and continuous improvement.
+          IT operations and infrastructure professional with 5+ years of
+          combined IT experience across financial services, automotive
+          manufacturing and higher education. Currently leading daily IT
+          operations at United Mortgage Lending, combining hands-on enterprise
+          systems administration with technical staff development,
+          infrastructure project management, MSP oversight, financial modeling
+          and continuous improvement.
         </p>
       </section>
 
       <!-- My go-to strengths (kept scannable for recruiters) -->
       <section class="section">
-        <h2 class="section-title">Core Competencies</h2>
+        <h2 class="section-title" id="core-competencies">Core Competencies</h2>
         <ul class="pill-row">
           <li>Imaging &amp; Deployment</li>
           <li>Help Desk &amp; Ticketing</li>
@@ -109,88 +141,213 @@
       <!-- Skills, but organized so they’re easy to skim -->
       <section class="section two-col">
         <div>
-          <h2 class="section-title">Technical Skills</h2>
+          <h2 class="section-title" id="technical-skills">Technical Skills</h2>
           <ul class="kv">
             <li>
               <span>Operating Systems</span
-              ><span>Windows 10/11, Windows Server (basics), Linux (Ubuntu)</span>
-            </li>
-            <li>
-              <span>Admin / Directory</span
-              ><span>Active Directory (users, groups, roles), RDP, Group Policy, Exchange online, Entra ID, Intune, Salesforce Admin, Sales Software Admin, M365 L2 Admin</span>
-            </li>
-            <li>
-              <span>Deployment</span
-              ><span>Imaging via boot media/NAS; SCCM OSD; Intune/Azure for devices</span>
-            </li>
-            <li>
-              <span>Networking</span
-              ><span>IPv4 basics, DHCP/DNS concepts, Auvik Admin, ISP management, Network diagnostics, Access Points, switches, firewalls, VLAN exposure, print servers</span>
-            </li>
-            <li><span>Web/Dev</span><span>Node.js, Express, HTML/CSS/JS</span></li>
-            <li>
-              <span>Tools</span
               ><span
-                >Git/GitHub, VirtualBox, Remote Desktop, ticketing systems(footprints/internal systems), Wireshark, VS Code, pgAdmin</span
+                >Windows 10/11, Windows Server (basics), Linux (Ubuntu)</span
               >
             </li>
             <li>
-              <span>Hardware</span><span>Laptops/desktops (RAM, keyboards, trackpads, displays)</span>
+              <span>Admin / Directory</span
+              ><span
+                >Active Directory (users, groups, roles), RDP, Group Policy,
+                Exchange online, Entra ID, Intune, Salesforce Admin, Sales
+                Software Admin, M365 L2 Admin</span
+              >
+            </li>
+            <li>
+              <span>Deployment</span
+              ><span
+                >Imaging via boot media/NAS; SCCM OSD; Intune/Azure for
+                devices</span
+              >
+            </li>
+            <li>
+              <span>Networking</span
+              ><span
+                >IPv4 basics, DHCP/DNS concepts, Auvik Admin, ISP management,
+                Network diagnostics, Access Points, switches, firewalls, VLAN
+                exposure, print servers</span
+              >
+            </li>
+            <li>
+              <span>Web/Dev</span><span>Node.js, Express, HTML/CSS/JS</span>
+            </li>
+            <li>
+              <span>Tools</span
+              ><span
+                >Git/GitHub, VirtualBox, Remote Desktop, ticketing
+                systems(footprints/internal systems), Wireshark, VS Code,
+                pgAdmin</span
+              >
+            </li>
+            <li>
+              <span>Hardware</span
+              ><span
+                >Laptops/desktops (RAM, keyboards, trackpads, displays)</span
+              >
             </li>
             <li>
               <span>Security</span
-              ><span>Phishing awareness, data protection, endpoint compliance, IAM, MFA Enforcement, PIM management, Conditional Access, Disposal practices, &amp; bitlocker</span>
+              ><span
+                >Phishing awareness, data protection, endpoint compliance, IAM,
+                MFA Enforcement, PIM management, Conditional Access, Disposal
+                practices, &amp; bitlocker</span
+              >
             </li>
-            <li><span>Cloud &amp; Identity</span><span>Microsoft 365, Entra ID, Exchange Online, Intune, MFA, PIM, RBAC, Conditional Access</span></li>
-            <li><span>Enterprise Administration</span><span>Salesforce, DialPad, Five9, Bonzo, Teams, Slack, SharePoint, OneDrive, BricsCAD, Teamcenter, Spaceclaim, CAD Application Support, Verizon business administration</span></li>
-            <li><span>Operations &amp; Projects</span><span>Asana, ITSM, KPI reporting, procurement, MSP oversight, contract negotiation</span></li>
-            <li><span>Infrastructure &amp; Integration</span><span>UniFi Admin, Bluestream A/V, Lucidchart, SFTP, SSH keys, vendor integrations, DNS/SSL troubleshooting, printer servers, software license management, structured cabling</span></li>
-            <li><span>Automation &amp; Platforms</span><span>PowerShell, Python, Autopilot, NinjaOne, ImmyBot, CIPP, Copilot and AVD planning</span></li>
+            <li>
+              <span>Cloud &amp; Identity</span
+              ><span
+                >Microsoft 365, Entra ID, Exchange Online, Intune, MFA, PIM,
+                RBAC, Conditional Access</span
+              >
+            </li>
+            <li>
+              <span>Enterprise Administration</span
+              ><span
+                >Salesforce, DialPad, Five9, Bonzo, Teams, Slack, SharePoint,
+                OneDrive, BricsCAD, Teamcenter, Spaceclaim, CAD Application
+                Support, Verizon business administration</span
+              >
+            </li>
+            <li>
+              <span>Operations &amp; Projects</span
+              ><span
+                >Asana, ITSM, KPI reporting, procurement, MSP oversight,
+                contract negotiation</span
+              >
+            </li>
+            <li>
+              <span>Infrastructure &amp; Integration</span
+              ><span
+                >UniFi Admin, Bluestream A/V, Lucidchart, SFTP, SSH keys, vendor
+                integrations, DNS/SSL troubleshooting, printer servers, software
+                license management, structured cabling</span
+              >
+            </li>
+            <li>
+              <span>Automation &amp; Platforms</span
+              ><span
+                >PowerShell, Python, Autopilot, NinjaOne, ImmyBot, CIPP, Copilot
+                and AVD planning</span
+              >
+            </li>
           </ul>
         </div>
         <aside class="note">
-          <h3 class="note-title">Focus Areas</h3>
+          <h3 class="note-title" id="resume-focus-areas">Focus Areas</h3>
           <p>
-            Troubleshooting workflows, consistent imaging, and friction-free onboarding of users and
-            devices.
+            Troubleshooting workflows, consistent imaging, and friction-free
+            onboarding of users and devices.
           </p>
         </aside>
       </section>
 
       <!-- Real experience, numbers included -->
       <section class="section">
-        <h2 class="section-title">Experience</h2>
+        <h2 class="section-title" id="experience">Experience</h2>
 
         <article class="item">
           <header>
-            <h3>IT Operations &amp; Infrastructure Administrator</h3>
+            <h3 id="resume-it-operations-infrastructure-administrator">IT Operations &amp; Infrastructure Administrator</h3>
             <div class="meta">
               <span>United Mortgage Lending — Troy, MI</span>
               <span>Feb 2026 – Present</span>
             </div>
           </header>
           <ul class="bullets">
-            <li>Lead daily IT operations supporting <strong>450+ employees</strong> and approximately <strong>700 devices</strong>; coach IT personnel, delegate assignments, prioritize workloads and coordinate Level 3 escalations.</li>
-            <li>Identify <strong>$175,000+</strong> in estimated combined projected savings and capital cost avoidance through contract negotiations, hardware reuse and co-managed IT planning.</li>
-            <li>Negotiate telecom and printer agreements with 24% and 26% rate reductions, respectively, representing $40,000+ in projected contractual savings; reduce desktop, laptop and dock acquisition costs by 31%, 25% and 60%.</li>
-            <li>Develop co-managed IT service delivery proposals and financial models to evaluate staffing, licensing, service quality and scalability.</li>
-            <li>Lead concurrent office expansion and infrastructure projects across three floors, delivering <strong>210 desk installations</strong> and associated power infrastructure; manage schedules, dependencies and risks using Asana.</li>
-            <li>Coordinate competitive contractor bids, procurement, structured cabling, electrical infrastructure, network expansion, municipal permitting, occupancy approvals and fire-code remediation planning.</li>
-            <li>Conduct service delivery and asset utilization reviews; present executive recommendations and coordinate with business leadership, HR and external partners.</li>
-            <li>Build Salesforce ITSM workflows, dashboards and KPIs; have managed <strong>978 cases</strong> with a <strong>99.6% closure rate</strong> and 30-minute median assignment-to-closure time.</li>
-            <li>Own onboarding and offboarding, including hiring waves and merger-related technology transitions; coordinate account provisioning, access removal and equipment readiness.</li>
-            <li>Oversee procurement, inventory and asset lifecycle management; have reimaged and redeployed <strong>250+ workstations</strong> to extend equipment lifecycles.</li>
-            <li>Administer Microsoft 365, Entra ID, Exchange Online and Intune; manage identity lifecycle, privileged access, MFA, licensing, endpoint compliance and application deployment in coordination with the MSP.</li>
-            <li>Plan enterprise AI readiness, Microsoft Copilot and Azure Virtual Desktop initiatives, defining requirements, security controls, scope, rollout sequencing and user training.</li>
-            <li>Support Salesforce, Five9 and Bonzo enterprise applications; troubleshoot dialer connectivity, access, CRM workflows and service disruptions.</li>
-            <li>Coordinate enterprise security and identity governance improvements, including MFA enforcement, privileged access management, legacy account remediation and shared mailbox conversions.</li>
-            <li>Support enterprise network infrastructure, coordinating UniFi administration, switch expansion, ISP connectivity, structured cabling and DNS/SSL troubleshooting.</li>
+            <li>
+              Lead daily IT operations supporting
+              <strong>450+ employees</strong> and approximately
+              <strong>700 devices</strong>; coach IT personnel, delegate
+              assignments, prioritize workloads and coordinate Level 3
+              escalations.
+            </li>
+            <li>
+              Identify <strong>$175,000+</strong> in estimated combined
+              projected savings and capital cost avoidance through contract
+              negotiations, hardware reuse and co-managed IT planning.
+            </li>
+            <li>
+              Negotiate telecom and printer agreements with 24% and 26% rate
+              reductions, respectively, representing $40,000+ in projected
+              contractual savings; reduce desktop, laptop and dock acquisition
+              costs by 31%, 25% and 60%.
+            </li>
+            <li>
+              Develop co-managed IT service delivery proposals and financial
+              models to evaluate staffing, licensing, service quality and
+              scalability.
+            </li>
+            <li>
+              Lead concurrent office expansion and infrastructure projects
+              across three floors, delivering
+              <strong>210 desk installations</strong> and associated power
+              infrastructure; manage schedules, dependencies and risks using
+              Asana.
+            </li>
+            <li>
+              Coordinate competitive contractor bids, procurement, structured
+              cabling, electrical infrastructure, network expansion, municipal
+              permitting, occupancy approvals and fire-code remediation
+              planning.
+            </li>
+            <li>
+              Conduct service delivery and asset utilization reviews; present
+              executive recommendations and coordinate with business leadership,
+              HR and external partners.
+            </li>
+            <li>
+              Build Salesforce ITSM workflows, dashboards and KPIs; have managed
+              <strong>978 cases</strong> with a
+              <strong>99.6% closure rate</strong> and 30-minute median
+              assignment-to-closure time.
+            </li>
+            <li>
+              Own onboarding and offboarding, including hiring waves and
+              merger-related technology transitions; coordinate account
+              provisioning, access removal and equipment readiness.
+            </li>
+            <li>
+              Oversee procurement, inventory and asset lifecycle management;
+              have reimaged and redeployed <strong>250+ workstations</strong> to
+              extend equipment lifecycles.
+            </li>
+            <li>
+              Administer Microsoft 365, Entra ID, Exchange Online and Intune;
+              manage identity lifecycle, privileged access, MFA, licensing,
+              endpoint compliance and application deployment in coordination
+              with the MSP.
+            </li>
+            <li>
+              Plan enterprise AI readiness, Microsoft Copilot and Azure Virtual
+              Desktop initiatives, defining requirements, security controls,
+              scope, rollout sequencing and user training.
+            </li>
+            <li>
+              Support Salesforce, Five9 and Bonzo enterprise applications;
+              troubleshoot dialer connectivity, access, CRM workflows and
+              service disruptions.
+            </li>
+            <li>
+              Coordinate enterprise security and identity governance
+              improvements, including MFA enforcement, privileged access
+              management, legacy account remediation and shared mailbox
+              conversions.
+            </li>
+            <li>
+              Support enterprise network infrastructure, coordinating UniFi
+              administration, switch expansion, ISP connectivity, structured
+              cabling and DNS/SSL troubleshooting.
+            </li>
           </ul>
         </article>
 
         <article class="item">
           <header>
-            <h3>Information Support Specialist (Internship)</h3>
+            <h3 id="resume-information-support-specialist-internship">Information Support Specialist (Internship)</h3>
             <div class="meta">
               <span>Oakland University — Auburn Hills, MI</span>
               <span>Aug 2023 – Dec 2025</span>
@@ -198,28 +355,29 @@
           </header>
           <ul class="bullets">
             <li>
-              Imaged and deployed large batches of Windows machines using standardized boot media
-              and NAS-hosted images; reduced typical setup time through checklists and verified
-              post-deploy steps.
+              Imaged and deployed large batches of Windows machines using
+              standardized boot media and NAS-hosted images; reduced typical
+              setup time through checklists and verified post-deploy steps.
             </li>
             <li>
-              Provided front-line help desk support; triaged issues across hardware, OS, and account
-              access; documented fixes to improve first-contact resolution.
+              Provided front-line help desk support; triaged issues across
+              hardware, OS, and account access; documented fixes to improve
+              first-contact resolution.
             </li>
             <li>
-              Managed computer inventory and coordinated deployment of replacement devices across
-              the library and labs.
+              Managed computer inventory and coordinated deployment of
+              replacement devices across the library and labs.
             </li>
             <li>
-              Performed Active Directory updates for local machines and assisted with remote desktop
-              operations for staff and student workers.
+              Performed Active Directory updates for local machines and assisted
+              with remote desktop operations for staff and student workers.
             </li>
           </ul>
         </article>
 
         <article class="item">
           <header>
-            <h3>IT Operations Engineer (Contract through Randstad)</h3>
+            <h3 id="resume-it-operations-engineer-contract-through-randstad">IT Operations Engineer (Contract through Randstad)</h3>
             <div class="meta">
               <span>Plastic Omnium — Troy, MI</span>
               <span>Sept 2021 – May 2023</span>
@@ -227,43 +385,48 @@
           </header>
           <ul class="bullets">
             <li>
-              Imaged/reimaged hundreds of laptops and desktops; maintained a consistent workflow
-              using company boot media and network-delivered images.
+              Imaged/reimaged hundreds of laptops and desktops; maintained a
+              consistent workflow using company boot media and network-delivered
+              images.
             </li>
             <li>
-              Resolved <strong>1300+ tickets</strong> supporting <strong>400+ users</strong> across
-              North America; prioritized issues and communicated clearly with non-technical users.
+              Resolved <strong>1300+ tickets</strong> supporting
+              <strong>400+ users</strong> across North America; prioritized
+              issues and communicated clearly with non-technical users.
             </li>
             <li>
-              Managed mobile devices for <strong>350+ users</strong> with Microsoft Azure/Intune;
-              handled enrollments, profiles, and lifecycle changes.
+              Managed mobile devices for <strong>350+ users</strong> with
+              Microsoft Azure/Intune; handled enrollments, profiles, and
+              lifecycle changes.
             </li>
             <li>
-              Heavy Active Directory usage handling user roles/permissions; supported print server
-              administration and queue issues.
+              Heavy Active Directory usage handling user roles/permissions;
+              supported print server administration and queue issues.
             </li>
             <li>
-              Led an e-waste initiative disposing of <strong>2+ tons</strong> of electronics;
-              documented chain of custody and compliant data destruction.
+              Led an e-waste initiative disposing of <strong>2+ tons</strong> of
+              electronics; documented chain of custody and compliant data
+              destruction.
             </li>
             <li>
-              Supported off-site users with RDP and SCCM; executed remote diagnostics to resolve
-              workstation performance and access problems.
+              Supported off-site users with RDP and SCCM; executed remote
+              diagnostics to resolve workstation performance and access
+              problems.
             </li>
             <li>
-              Performed hardware repairs (screens, keyboards, trackpads, RAM); processed
-              shipping/receiving for repairs and spare parts.
+              Performed hardware repairs (screens, keyboards, trackpads, RAM);
+              processed shipping/receiving for repairs and spare parts.
             </li>
             <li>
-              Followed strict security practices around phishing, data handling, and device
-              retirement.
+              Followed strict security practices around phishing, data handling,
+              and device retirement.
             </li>
           </ul>
         </article>
 
         <article class="item">
           <header>
-            <h3>Customer Operations (Click-List Associate → Courtesy Clerk)</h3>
+            <h3 id="resume-customer-operations-click-list-associate-courtesy-clerk">Customer Operations (Click-List Associate → Courtesy Clerk)</h3>
             <div class="meta">
               <span>Kroger — Shelby Township, MI</span>
               <span>May 2017 – Sept 2022</span>
@@ -271,14 +434,16 @@
           </header>
           <ul class="bullets">
             <li>
-              Recognized for reliability and customer service; handled high-volume order prep and
-              curbside delivery.
+              Recognized for reliability and customer service; handled
+              high-volume order prep and curbside delivery.
             </li>
             <li>
-              Supported store operations and recycling/bottle return logistics. Alongside bagging and cart gathering.
+              Supported store operations and recycling/bottle return logistics.
+              Alongside bagging and cart gathering.
             </li>
             <li>
-              Awarded multiple times for customer satisfaction and problem resolution.
+              Awarded multiple times for customer satisfaction and problem
+              resolution.
             </li>
           </ul>
         </article>
@@ -286,57 +451,81 @@
 
       <!-- Project highlights with links so people can dig in -->
       <section class="section">
-        <h2 class="section-title">Selected Projects</h2>
+        <h2 class="section-title" id="selected-projects">Selected Projects</h2>
 
         <article class="item compact">
           <header>
-            <h3>DeepScan — Resume Builder &amp; Job Matching</h3>
-            <div class="meta"><span>Node/Express • HTML/CSS/JS • GitHub Pages</span></div>
+            <h3 id="resume-deepscan-resume-builder-job-matching">DeepScan — Resume Builder &amp; Job Matching</h3>
+            <div class="meta">
+              <span>Node/Express • HTML/CSS/JS • GitHub Pages</span>
+            </div>
           </header>
           <ul class="bullets">
             <li>
-              Deepscan was my senior capstone project. Its main purpose is to allow users to input their own resume via text or file uploading to get an enhanced version using the Deepseek API. It also features a guided resume building section helping users make a resume with no prior document.
+              Deepscan was my senior capstone project. Its main purpose is to
+              allow users to input their own resume via text or file uploading
+              to get an enhanced version using the Deepseek API. It also
+              features a guided resume building section helping users make a
+              resume with no prior document.
             </li>
             <li>
-              Built a Node/Express backend for file uploads and parsing (PDF/DOCX) with robust error
-              handling and clear logs.
+              Built a Node/Express backend for file uploads and parsing
+              (PDF/DOCX) with robust error handling and clear logs.
             </li>
             <li>
-              Diagnosed deployment issues on Hostinger/CyberPanel; standardized environment
-              configuration and logging to stabilize uploads.
+              Diagnosed deployment issues on Hostinger/CyberPanel; standardized
+              environment configuration and logging to stabilize uploads.
             </li>
             <li>
-              Collaborated with a team on feature scope, documentation, presentation
-              deliverables, and extensive troubleshooting.
+              Collaborated with a team on feature scope, documentation,
+              presentation deliverables, and extensive troubleshooting.
             </li>
             <li>
-              <a href="https://github.com/BryceLucas/DeepScan" target="_blank" rel="noopener"
-                >GitHub</a>
+              <a
+                href="https://github.com/BryceLucas/DeepScan"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
             </li>
           </ul>
           <br />
-          <img src="../assets/img/DeepScan_Homepage.png" alt="DeepScan Homepage screenshot" style="max-width:100%;border-radius:8px;border:1px solid var(--border);" />
+          <img
+            src="../assets/img/DeepScan_Homepage.png"
+            alt="DeepScan Homepage screenshot"
+            style="
+              max-width: 100%;
+              border-radius: 8px;
+              border: 1px solid var(--border);
+            "
+          />
         </article>
 
         <article class="item compact">
           <header>
-            <h3>GriZilly</h3>
+            <h3 id="resume-grizilly">GriZilly</h3>
             <div class="meta"><span>JavaScript • Frontend UI/UX</span></div>
           </header>
           <ul class="bullets">
             <li>
-              Application focusing on allowing users to play music that is downloaded on their
-              computer through various music file formats.
+              Application focusing on allowing users to play music that is
+              downloaded on their computer through various music file formats.
             </li>
             <li>
-              Main features include the ability to play/pause music, skip tracks, and add directories to sort music.
+              Main features include the ability to play/pause music, skip
+              tracks, and add directories to sort music.
             </li>
             <li>
-              Built with Java using Maven for project management and dependency handling.
+              Built with Java using Maven for project management and dependency
+              handling.
             </li>
             <li>
-              <a href="https://github.com/BryceLucas/GriZilly" target="_blank" rel="noopener"
-                >GitHub</a>
+              <a
+                href="https://github.com/BryceLucas/GriZilly"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
             </li>
           </ul>
           <!-- No screenshot yet for GriZilly -->
@@ -344,66 +533,97 @@
 
         <article class="item compact">
           <header>
-            <h3>Library Management System (C++)</h3>
+            <h3 id="resume-library-management-system-c">Library Management System (C++)</h3>
             <div class="meta"><span>C++ • Data Structures</span></div>
           </header>
           <ul class="bullets">
             <li>
-              CLI-based management of books and patrons; applied arrays/lists/queues with clear
-              documentation.
+              CLI-based management of books and patrons; applied
+              arrays/lists/queues with clear documentation.
             </li>
             <li>
-              Ability to search for, borrow, and return books with a wait list system showing when books are not available and how many people are ahead of you.
+              Ability to search for, borrow, and return books with a wait list
+              system showing when books are not available and how many people
+              are ahead of you.
             </li>
             <li>
               <a
                 href="https://github.com/BryceLucas/Librarymanagement"
                 target="_blank"
                 rel="noopener"
-                >GitHub</a>
+                >GitHub</a
+              >
             </li>
           </ul>
           <br />
-          <img src="../assets/img/Library_Management_System.png" alt="Library Management System screenshot" style="max-width:100%;border-radius:8px;border:1px solid var(--border);" />
+          <img
+            src="../assets/img/Library_Management_System.png"
+            alt="Library Management System screenshot"
+            style="
+              max-width: 100%;
+              border-radius: 8px;
+              border: 1px solid var(--border);
+            "
+          />
         </article>
       </section>
 
       <!-- School details -->
       <section class="section">
-        <h2 class="section-title">Education</h2>
+        <h2 class="section-title" id="education">Education</h2>
         <article class="item">
           <header>
-            <h3>B.S., Information Technology</h3>
+            <h3 id="resume-b-s-information-technology">B.S., Information Technology</h3>
             <div class="meta">
               <span>Oakland University — Rochester, MI</span>
               <span>2021 – 2025 (December)</span>
             </div>
           </header>
           <p class="muted">
-            Relevant coursework: Systems Administration, Networking, Data Structures, Database
-            Design, HCI, Security Fundamentals, APIs, IT Project Management.
+            Relevant coursework: Systems Administration, Networking, Data
+            Structures, Database Design, HCI, Security Fundamentals, APIs, IT
+            Project Management.
           </p>
         </article>
       </section>
 
       <!-- A few extras that round me out -->
       <section class="section">
-        <h2 class="section-title">Awards &amp; Activities</h2>
+        <h2 class="section-title" id="awards-activities">Awards &amp; Activities</h2>
         <article class="card recognition-card recognition-card-compact">
-          <a class="recognition-photo" href="../assets/img/Hardest%20Worker%202026.jpg" target="_blank" rel="noopener" aria-label="View full award photograph">
-            <img src="../assets/img/Hardest%20Worker%202026.jpg" alt="United Mortgage Lending Hardest Worker of 2026 award" loading="lazy" />
+          <a
+            class="recognition-photo"
+            href="../assets/img/Hardest%20Worker%202026.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="View full award photograph"
+          >
+            <img
+              src="../assets/img/Hardest%20Worker%202026.jpg"
+              alt="United Mortgage Lending Hardest Worker of 2026 award"
+              loading="lazy"
+            />
           </a>
           <div class="recognition-content">
-            <p class="recognition-date">December 2026 · United Mortgage Lending</p>
-            <h3>Hardest Worker of 2026</h3>
-            <p class="muted">Received company-wide recognition at United Mortgage Lending's annual company celebration on December 11, 2026.</p>
+            <p class="recognition-date">
+              December 2026 · United Mortgage Lending
+            </p>
+            <h3 id="resume-hardest-worker-of-2026">Hardest Worker of 2026</h3>
+            <p class="muted">
+              Received company-wide recognition at United Mortgage Lending's
+              annual company celebration on December 11, 2026.
+            </p>
           </div>
         </article>
         <ul class="bullets">
-          <li>Performance recognitions at Kroger for reliability and customer praise.</li>
           <li>
-            Team contributor on multiple university software projects; frequent lead on
-            documentation, troubleshooting, project structure and initial creation.
+            Performance recognitions at Kroger for reliability and customer
+            praise.
+          </li>
+          <li>
+            Team contributor on multiple university software projects; frequent
+            lead on documentation, troubleshooting, project structure and
+            initial creation.
           </li>
         </ul>
       </section>
@@ -419,7 +639,7 @@
 
     <script>
       // Auto-update the year so the footer never looks stale
-      const y = document.getElementById('year');
+      const y = document.getElementById("year");
       if (y) y.textContent = new Date().getFullYear();
     </script>
   </body>
